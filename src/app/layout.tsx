@@ -26,7 +26,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" className="md:h-[100dvh] md:flex md:justify-center md:items-center">
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased relative h-dvh md:h-auto`}
       >
